@@ -1,0 +1,12 @@
+# LangGraph & LangChain
+langgraph>=0.2.0,<2.0.0
+langchain>=0.3.0,<2.0.0
+langchain-core>=0.3.0,<2.0.0
+langchain-openai>=0.2.0,<2.0.0
+
+# 数据校验 & 配置
+pydantic>=2.0.0,<3.0.0
+python-dotenv>=1.0.0,<2.0.0
+
+# OpenAI SDK（langchain-openai 依赖，GLM 等兼容接口也需要）
+openai>=1.50.0,<2.0.0
